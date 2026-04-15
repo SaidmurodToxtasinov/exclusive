@@ -1,0 +1,471 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+header{
+    padding-top: 45px;
+    padding-bottom: 20px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+     position: fixed;
+    background: white;
+    top: 0px;
+    left: 0px;
+    z-index: 2;
+    width: 100%;
+    padding-top: 45px;
+    padding-bottom: 25px;
+    border: 1px solid grey;
+}
+nav ul{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+nav h1{
+    font-family: sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    line-height: 24px;
+    letter-spacing: 3%;
+    color: #000000;
+}
+nav h1:hover{
+    font-size: 28px;
+    transition: 1s;
+}
+nav ul li a{
+    font-family: sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #000000;
+}
+nav ul li a:hover{
+    font-size: 19px;
+    transition: 1s;
+}
+nav ul div{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    width: 243px;
+    height: 38px;
+    border-radius: 4px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    background: #f5f5f5;
+    justify-content: center;
+}
+nav ul div:hover{
+    width: 260px;
+    height: 45px;
+    transition: 1s;
+}
+nav ul div input{
+    border: none;
+    background: #f5f5f5;
+
+}
+nav ul li svg:hover{
+    width: 28px;
+    height: 28px;
+    transition: 1s;
+}
+
+.d1{
+    margin: 120px 175px;
+    gap: 15px;
+    display: flex;
+    align-items: center;
+}
+.d1 a:nth-child(1){
+    font-family: sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    letter-spacing: 0%;
+    color: #666565;
+}
+.d1 a:nth-child(1):hover{
+    font-size: 16px;
+    transition: 1s;
+}
+.d1 a:nth-child(2){
+    font-family: sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    letter-spacing: 0%;
+    color: #000000;
+}
+.d1 a:nth-child(2):hover{
+    font-size: 16px;
+    transition: 1s;
+}
+
+.d2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.d2 section img{
+    width: 837px;
+    height: 609px;
+}
+.d2 section img:hover{
+    width: 850px;
+    height: 622px;
+    transition: 1s;
+}
+.d2 section h1{
+    font-family: sans-serif;
+    font-weight: 600;
+    font-size: 54px;
+    line-height: 64px;
+    letter-spacing: 6%;
+    color: #000000;
+}
+.d2 section h1:hover{
+    font-family: sans-serif;
+    font-size: 56px;
+    transition: 1s;
+}
+.d2 section p{
+    font-family: sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    letter-spacing: 0%;
+    color: #000000;
+    margin-top: 40px;
+}
+.d2 section p:hover{
+    font-size: 18px;
+    transition: 1s;
+}
+.d3{
+    margin-top: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.d3 section{
+    width: 270px;
+    height: 230px;
+    border-radius: 4px;
+    border: 1px solid grey;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.d3 section:hover{
+    width: 285px;
+    height: 245px;
+    transition: 1s;
+}
+.d3 section:nth-child(2){
+    background: #db4444;
+
+}
+
+.d3 section:nth-child(2) h1{
+    font-family: sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 30px;
+    letter-spacing: 4%;
+    margin-top: 24px;
+    color: #ffffff;
+}
+.d3 section:nth-child(2) h1:hover{
+    font-size: 34px;
+    transition: 1s;
+}
+.d3 section h1{
+     font-family: sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 30px;
+    letter-spacing: 4%;
+    margin-top: 24px;
+}
+.d3 section h1:hover{
+    font-size: 34px;
+    transition: 1s;
+}
+.d3 section:nth-child(2) p{
+    font-family: sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    margin-top: 12px;
+    letter-spacing: 0%;
+    color: #ffffff;
+}
+.d3 section:nth-child(2) p:hover{
+    font-size: 18px;
+    transition: 1s;
+}
+.d3 section p{
+     font-family: sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    margin-top: 12px;
+    letter-spacing: 0%;
+}
+.d3 section p:hover{
+    font-size: 18px;
+    transition: 1s;
+}
+.d4{
+    margin-top: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+}
+.d4 section{
+    justify-content: start;
+    text-align: start;
+}
+.d4 section img:nth-child(1){
+    width: 370px;
+    height: 430px;
+    border-radius: 4px;
+}
+.d4 section img:nth-child(1):hover{
+    width: 385px;
+    height: 445px;
+    transition: 1s;
+}
+.d4 section h1{
+    margin-top: 32px;
+    font-family: sans-serif;
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 30px;
+    letter-spacing: 4%;
+    color: #000000;
+}
+.d4 section h1:hover{
+    font-size: 34px;
+    transition: 1s;
+}
+.d4 section p{
+    margin-top: 8px;
+    font-family: sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 0%;
+    color: #000000;
+}
+.d4 section p:hover{
+    font-family: sans-serif;
+    font-size: 18px;
+    transition: 1s;
+}
+.d4 section img:nth-child(2){
+    width: 104px;
+    height: 24px;
+    margin-top: 16px;
+}
+
+
+
+
+
+
+.my-services {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin: 50px 0;
+    margin-top: 140px;
+}
+
+.my-service-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.my-service-icon {
+    width: 60px;
+    height: 60px;
+    border: 2px solid #333;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.my-service-title {
+    font-weight: bold;
+    margin-bottom: 5px;
+    font-size: 15px;
+}
+
+.my-service-desc {
+    font-size: 13px;
+    color: #666;
+}
+
+
+
+
+.my-footer {
+    background: #111;
+    color: #ddd;
+    padding: 50px 20px 30px;
+    width: 110%;
+    align-items: center;
+    position: relative;
+    right: 200px;
+    font-family: sans-serif;
+}
+
+.my-footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr 1fr 1.2fr;
+    gap: 30px;
+}
+
+.my-footer-col h3 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.my-footer-col ul {
+    list-style: none;
+}
+
+.my-footer-col ul li {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.my-footer-col a {
+    color: #ddd;
+    text-decoration: none;
+}
+
+.my-subscribe {
+    margin-bottom: 20px;
+}
+
+.my-subscribe input {
+    padding: 12px;
+    width: 100%;
+    border: 1px solid #444;
+    background: transparent;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.my-subscribe button {
+    padding: 12px 20px;
+    background: white;
+    color: black;
+    border: none;
+    cursor: pointer;
+}
+
+.my-qr-code {
+    width: 120px;
+    margin-top: 10px;
+}
+
+.my-social-icons {
+    margin-top: 20px;
+}
+
+.my-social-icons a {
+    color: #ddd;
+    margin-right: 15px;
+    font-size: 20px;
+}
+
+.my-copyright {
+    text-align: center;
+    padding-top: 30px;
+    border-top: 1px solid #333;
+    margin-top: 40px;
+    font-size: 13px;
+    color: #777;
+}
+
+@media only screen and (max-width: 400px) {
+
+    nav {
+       flex-direction: column;
+        gap: 20px;
+        padding: 10px;
+        flex-wrap: wrap;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+    }
+    nav ul:nth-child(1){
+        flex-direction: column;
+    }
+
+    nav ul div {
+        width: 100%;
+    }
+
+    nav ul li svg {
+        display: none;
+    }
+    .d2{
+        flex-direction: column;
+    }
+    .d2 section img{
+        width: 100%;
+    }
+    .d2 section{
+        flex-wrap: wrap;
+    }
+    .d3{
+        flex-direction: column;
+    }
+    .d4{
+        flex-direction: column;
+    }
+   .my-services{
+    flex-direction: column;
+   }
+   
+    .my-footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .my-footer {
+        width: 100%;
+        right: 0;
+    }
+
+}
+
+
